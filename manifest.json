@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Disney Plus Hotkeys",
+  "version": "1.0",
+  "description": "Adds keyboard shortcuts for Disney Plus web player",
+  "permissions": [
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.disneyplus.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "disneyplus-hotkeys@example.com"
+    }
+  }
+}
